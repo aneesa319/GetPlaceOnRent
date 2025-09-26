@@ -1,0 +1,206 @@
+/* import a modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg: #ffffff;
+  --muted: #6b7280;
+  --dark: #0f1724;
+  --brand: #1a3d8f; /* navbar */
+  --accent: #facc15; /* yellow for hover/active */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: var(--dark);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: var(--brand);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(10,20,40,0.06);
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo left, links right */
+  padding: 14px 20px;
+}
+
+/* logo */
+.logo {
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+/* nav links */
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 6px 0;
+  transition: color .15s ease, border-color .15s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.nav-links .active {
+  border-bottom: 3px solid var(--accent);
+  color: var(--accent);
+  padding-bottom: 3px;
+  font-weight: 600;
+}
+
+/* MAIN CONTENT WRAPPER */
+.site-content {
+  padding-top: 28px; /* space under sticky navbar */
+}
+
+/* GENERAL INFO HERO */
+.hero {
+  background: #f8fafc;
+  padding: 56px 0;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.hero .hero-title {
+  font-size: 56px;
+  line-height: 1.02;
+  margin: 0 0 18px 0;
+  color: #0f1724;
+  font-weight: 700;
+}
+
+.hero .lead {
+  color: var(--muted);
+  max-width: 880px;
+  margin-bottom: 18px;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.hero ul {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.hero .note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* PRIVACY POLICY */
+.policy {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.65;
+}
+
+.policy h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.policy h3 {
+  margin-top: 24px;
+  font-size: 20px;
+  color: var(--brand);
+}
+
+/* FEEDBACK FORM */
+.feedback {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.feedback h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feedback label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.feedback input,
+.feedback textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.feedback button {
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+.feedback button:hover {
+  background: #153272;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-inner {
+    padding: 12px 14px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .hero .hero-title {
+    font-size: 34px;
+  }
+
+  .hero {
+    padding: 36px 0;
+  }
+}
